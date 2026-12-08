@@ -1,5 +1,6 @@
 project:
   name: BRTrains3
+  slug: brtrains3
   build: true
   docs: true
   target_folders:
